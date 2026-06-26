@@ -177,4 +177,5 @@ const movies = [
   },
 ];
 
+export { movies };
 export default movies;
